@@ -1,5 +1,3 @@
-## F.A.Q.
-
 ### Isn't this just a mod for a game?
 
 Shh.
