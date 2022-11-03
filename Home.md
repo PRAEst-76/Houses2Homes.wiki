@@ -4,8 +4,6 @@ Houses2Homes is a charitable organisation that aims to benefit the lives of peop
 
 ![2022_10_30_17_25_43](https://user-images.githubusercontent.com/43264557/199851238-94994d94-874d-4532-af8b-6fce0a39546a.jpg)
 
-***
-
 ## FAQ
 
 ### Isn't this just a mod for a game?
